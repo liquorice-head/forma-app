@@ -55,6 +55,7 @@ struct HistoryView: View {
             } else {
                 List(model.history) { entry in
                     Button {
+                        model.clearDocument()
                         model.cancelProcessing()
                         model.mode = entry.mode
                         model.sourceLanguage = entry.sourceLanguage ?? "Автоопределение"
